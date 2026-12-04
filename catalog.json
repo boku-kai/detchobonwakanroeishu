@@ -1,0 +1,27 @@
+{
+ "id": "w092",
+ "title": "粘葉本和漢朗詠集",
+ "yomi": "でっちょうぼんわかんろうえいしゅう",
+ "aliases": [
+  "粘葉本和漢朗詠抄"
+ ],
+ "writer": "伝藤原行成",
+ "writerYomi": "でん ふじわらのゆきなり",
+ "script": "仮名・漢字",
+ "era": "平安",
+ "country": "日本",
+ "witnesses": [
+  {
+   "name": "和漢朗詠集",
+   "kind": "",
+   "holder": "",
+   "source": "kana-meiseki",
+   "url": "https://commons.wikimedia.org/wiki/File:NDL1144769_%E3%81%8B%E3%81%AA%E5%90%8D%E8%B9%9F%E5%85%A8%E9%9B%86_%E7%AC%AC2(1).pdf",
+   "images": "4 冊",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
